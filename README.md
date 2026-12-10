@@ -22,6 +22,8 @@
 - **Facebook Fanpage:** [https://www.facebook.com/xenanghoanggia/](https://www.facebook.com/xenanghoanggia/)
 - **Kênh YouTube:** [https://www.youtube.com/@xenanghoanggiavn](https://www.youtube.com/@xenanghoanggiavn)
 - **Kênh TikTok:** [https://www.tiktok.com/@xenanghoanggia](https://www.tiktok.com/@xenanghoanggia)
+- **Pinterest Business:** [https://www.pinterest.com/xenanghoanggia/](https://www.pinterest.com/xenanghoanggia/)
+- **SlideShare:** [https://www.slideshare.net/contactxenanghangcuc?tab=about](https://www.slideshare.net/contactxenanghangcuc?tab=about)
 
 ## Thông tin Liên hệ Chính thức (Official NAP)
 
